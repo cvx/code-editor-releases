@@ -4,14 +4,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cove - Code editor for Mac</title>
 <link rel="icon" href="cove.png?v=740dd99590">
-<link rel="stylesheet" href="cove.css?v=2f8667ba4d">
+<link rel="stylesheet" href="cove.css?v=5478bf7307">
 <meta name="description" content="Cove is a code editor for macOS, with Assistant, Terminal, and Source Control built in.">
 <link rel="canonical" href="https://covecode.app/">
 <!-- The only absolute URLs on the page, and they have to be: a scraper resolves neither og:image
      nor og:url against the document, so a relative one is simply dropped and the link unfurls as
      bare text. Everything else stays relative, so the site still works opened off the filesystem.
      codecove.app is an alias that redirects here, which is why the canonical names this one.
-     og.png is cove.png with a 3px keyline (its alpha dilated, rgb(70,55,30) at 33%) baked in: the
+     og.png is cove.png with a 3px keyline (its alpha dilated, rgb(70,55,30) at 30%) baked in: the
      cream icon has no edge on a light unfurl card, and the page's own keyline is CSS. -->
 <meta property="og:url" content="https://covecode.app/">
 <meta property="og:title" content="Cove - Code editor for Mac">
@@ -73,15 +73,15 @@
     </div>
   </header>
   <p class="get">
-    <a class="dl" href="download/Cove-0.22.dmg">Download&nbsp;<span class="ver">0.22</span></a>
-    <span class="meta"><span class="release">Released <span class="nb">Nov 27, 2026</span>. <a href="release-notes">Release notes</a></span><span class="fine">For macOS 26 or later on Apple silicon (19 MB)</span></span>
+    <a class="dl" href="download/Cove-0.23.dmg">Download&nbsp;<span class="ver">0.23</span></a>
+    <span class="meta"><span class="cell"><span>Dec 2, 2026</span><a href="release-notes">Release notes</a></span><span class="cell"><span>macOS 26 or later</span><span>Apple silicon</span></span><span class="cell"><span>20 MB</span><span>Disk image</span></span></span>
   </p>
   <!-- A phone can't run the app, so there the download comes down to what a reader there wants of
        it: which version is out, when, and its notes, with the download and what it runs on a level
        under. Markup of its own, since .get's button holds the version. -->
   <p class="get-brief">
-    <span class="line"><span class="nb">Version 0.22, released Nov 27, 2026.</span> <a href="release-notes">Release&nbsp;notes</a></span>
-    <span class="line fine"><a href="download/Cove-0.22.dmg">Download</a> for macOS&nbsp;26 or later on Apple&nbsp;silicon <span class="nb">(19&nbsp;MB)</span></span>
+    <span class="line"><span class="nb">Version 0.23, released Dec 2, 2026.</span> <a href="release-notes">Release&nbsp;notes</a></span>
+    <span class="line fine"><a href="download/Cove-0.23.dmg">Download</a> for macOS&nbsp;26 or later on Apple&nbsp;silicon <span class="nb">(20&nbsp;MB)</span></span>
   </p>
   <section class="features">
     <h2 class="vh">Features</h2>
@@ -91,7 +91,7 @@
     </figure>
     <figure class="flip">
       <figcaption><strong>Assistant</strong><span>Claude Code and Codex, with your own accounts.</span><p>Ask about selected code. Keep personal and team accounts separate, with usage, model, and effort settings for each.</p><div class="gallery-buttons" role="group" hidden aria-label="Choose screenshot"><button type="button" data-view="0" aria-pressed="true">Chat</button><button type="button" data-view="1" aria-pressed="false">Accounts</button></div></figcaption>
-      <div class="gallery-views"><div><a href="shots/assistant-light.png?v=cf41af893d" aria-label="Assistant — enlarge"><picture><source srcset="shots/assistant-dark.png?v=de87a53a03" media="(prefers-color-scheme: dark)"><img class="window" src="shots/assistant-light.png?v=cf41af893d" width="2048" height="1280" alt="An Assistant window: a question, a tool call, and a reply with code in it." loading="lazy" decoding="async"></picture></a></div><div><a href="shots/settings-light.png?v=8940ed8d78" aria-label="Multiple accounts — enlarge"><picture><source srcset="shots/settings-dark.png?v=7a6219022d" media="(prefers-color-scheme: dark)"><img class="window" src="shots/settings-light.png?v=8940ed8d78" width="2048" height="1280" alt="Settings: two Claude accounts and a Codex account, each with its own usage, model, and effort level." loading="lazy" decoding="async"></picture></a></div></div>
+      <div class="gallery-views"><div><a href="shots/assistant-light.png?v=cf41af893d" aria-label="Assistant — enlarge"><picture><source srcset="shots/assistant-dark.png?v=de87a53a03" media="(prefers-color-scheme: dark)"><img class="window" src="shots/assistant-light.png?v=cf41af893d" width="2048" height="1280" alt="An Assistant window: a question, a tool call, and a reply with code in it." loading="lazy" decoding="async"></picture></a></div><div><a href="shots/settings-light.png?v=28d376374d" aria-label="Multiple accounts — enlarge"><picture><source srcset="shots/settings-dark.png?v=ab8746a270" media="(prefers-color-scheme: dark)"><img class="window" src="shots/settings-light.png?v=28d376374d" width="2048" height="1280" alt="Settings: two Claude accounts and a Codex account, each with its own usage, model, and effort level." loading="lazy" decoding="async"></picture></a></div></div>
     </figure>
     <figure>
       <figcaption><strong>Terminal</strong><span>Shells and their screens survive an app restart.</span><p>Search scrollback with ⌘F and open paths in output with ⌘-click.</p></figcaption>
@@ -115,15 +115,15 @@
     </figure>
     <figure class="flip">
       <figcaption><strong>Language servers</strong><span>Completion, diagnostics, definitions, and code actions.</span><p>Read symbol documentation on hover or alongside completion suggestions.</p><div class="gallery-buttons" role="group" hidden aria-label="Choose screenshot"><button type="button" data-view="0" aria-pressed="true">Docs</button><button type="button" data-view="1" aria-pressed="false">Completion</button></div></figcaption>
-      <div class="gallery-views"><div><a href="shots/hover-light.png?v=61b8f46e2e" aria-label="Docs — enlarge"><picture><source srcset="shots/hover-dark.png?v=ae0ab403c0" media="(prefers-color-scheme: dark)"><img src="shots/hover-light.png?v=61b8f46e2e" width="1280" height="800" alt="A hover over a JavaScript call: its signature, documentation, parameter, return and error sections, an example, and the version it arrived in." loading="lazy" decoding="async"></picture></a></div><div><a href="shots/language-servers-light.png?v=39f2ef84e8" aria-label="Language servers — enlarge"><picture><source srcset="shots/language-servers-dark.png?v=0bdbb8beef" media="(prefers-color-scheme: dark)"><img src="shots/language-servers-light.png?v=39f2ef84e8" width="1280" height="800" alt="A completion list for a typed Ruby call, the selected method’s documentation under it." loading="lazy" decoding="async"></picture></a></div></div>
+      <div class="gallery-views"><div><a href="shots/hover-light.png?v=c0a450fc09" aria-label="Docs — enlarge"><picture><source srcset="shots/hover-dark.png?v=856a43a33d" media="(prefers-color-scheme: dark)"><img src="shots/hover-light.png?v=c0a450fc09" width="1408" height="880" alt="A hover over a JavaScript call: its signature, documentation, parameter, return and error sections, an example, and the version it arrived in." loading="lazy" decoding="async"></picture></a></div><div><a href="shots/language-servers-light.png?v=81f7cf0bb1" aria-label="Language servers — enlarge"><picture><source srcset="shots/language-servers-dark.png?v=ab4a646dae" media="(prefers-color-scheme: dark)"><img src="shots/language-servers-light.png?v=81f7cf0bb1" width="1408" height="880" alt="TypeScript completions for Ripple.de, with documentation for the selected decode method below." loading="lazy" decoding="async"></picture></a></div></div>
     </figure>
     <figure>
       <figcaption><strong>Find in Workspace</strong><span>Search includes unsaved text in literal mode.</span><p>Use regular expressions or filter by path. Results open beside the matching file.</p></figcaption>
-      <a href="shots/search-light.png?v=74c8b905a8" aria-label="Find in Workspace — enlarge"><picture><source srcset="shots/search-dark.png?v=2f4d1a3323" media="(prefers-color-scheme: dark)"><img class="window" src="shots/search-light.png?v=74c8b905a8" width="2048" height="1280" alt="Workspace search results beside a matching source file, with search filters visible." loading="lazy" decoding="async"></picture></a>
+      <a href="shots/search-light.png?v=8380adab96" aria-label="Find in Workspace — enlarge"><picture><source srcset="shots/search-dark.png?v=8d61bb86d2" media="(prefers-color-scheme: dark)"><img class="window" src="shots/search-light.png?v=8380adab96" width="2048" height="1280" alt="The same varint match highlighted in the Search sidebar and editor, with filters collapsed." loading="lazy" decoding="async"></picture></a>
     </figure>
     <figure class="flip">
       <figcaption><strong>Quick Open</strong><span>File matching tolerates typos.</span><p>Search by part of a name or path. Quick Action also finds commands, tasks, and skills.</p><div class="gallery-buttons" role="group" hidden aria-label="Choose screenshot"><button type="button" data-view="0" aria-pressed="true">Files</button><button type="button" data-view="1" aria-pressed="false">Quick Action</button></div></figcaption>
-      <div class="gallery-views"><div><a href="shots/quick-open-light.png?v=c69eb2757e" aria-label="Quick Open — enlarge"><picture><source srcset="shots/quick-open-dark.png?v=dcd383ab57" media="(prefers-color-scheme: dark)"><img src="shots/quick-open-light.png?v=c69eb2757e" width="1280" height="800" alt="Quick Open over the editor: a misspelled path, the five files it meant found anyway, the matched letters picked out." loading="lazy" decoding="async"></picture></a></div><div><a href="shots/quick-action-light.png?v=51aa5e2a2b" aria-label="Quick Action — enlarge"><picture><source srcset="shots/quick-action-dark.png?v=ffd3d00cf3" media="(prefers-color-scheme: dark)"><img src="shots/quick-action-light.png?v=51aa5e2a2b" width="1280" height="800" alt="Quick Action showing matching commands." loading="lazy" decoding="async"></picture></a></div></div>
+      <div class="gallery-views"><div><a href="shots/quick-open-light.png?v=36fc4e288e" aria-label="Quick Open — enlarge"><picture><source srcset="shots/quick-open-dark.png?v=af9974c1f1" media="(prefers-color-scheme: dark)"><img src="shots/quick-open-light.png?v=36fc4e288e" width="1408" height="880" alt="Quick Open showing four files for the mistyped path rippel/encode, with matching letters highlighted." loading="lazy" decoding="async"></picture></a></div><div><a href="shots/quick-action-light.png?v=8ed9a49898" aria-label="Quick Action — enlarge"><picture><source srcset="shots/quick-action-dark.png?v=e830119465" media="(prefers-color-scheme: dark)"><img src="shots/quick-action-light.png?v=8ed9a49898" width="1408" height="880" alt="Quick Action showing matching commands." loading="lazy" decoding="async"></picture></a></div></div>
     </figure>
   </section>
 
