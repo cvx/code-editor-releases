@@ -3,6 +3,169 @@
     <channel>
         <title>Code Editor</title>
         <item>
+            <title>0.24</title>
+            <pubDate>Tue, 08 Dec 2026 02:19:12 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://covecode.app/release-notes</sparkle:fullReleaseNotesLink>
+            <sparkle:version>11635</sparkle:version>
+            <sparkle:shortVersionString>0.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>
+.cove-log { box-sizing: border-box; max-width: 680px; margin: 0 auto; padding: 6px 16px; }
+.cove-notes { margin: 0; padding: 0; list-style: none;
+              font: 13px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+              color: color-mix(in srgb, currentColor 90%, transparent); }
+.cove-notes li { position: relative; margin: 0 0 8px; padding-left: 75px; }
+.cove-notes .tag {
+  position: absolute; left: 0; top: 1px; padding: 1px 7px 2px; border-radius: 999px;
+  font-size: 10.5px; font-weight: 600; line-height: 1.44; letter-spacing: -0.005em;
+  white-space: nowrap; box-sizing: border-box; min-width: 50.5px; text-align: center;
+}
+.cove-notes li:is(.added, .fixed) .tag { letter-spacing: 0.01em; }
+.cove-notes li.added .tag { min-width: 54px; }
+.cove-notes li.improved .tag { letter-spacing: -0.02em; padding-inline: 6px; }
+.cove-notes li.added .tag { background: rgba(255, 144,   0, .59); color: #472b07; }
+.cove-notes li.fixed .tag { background: rgba( 30, 184,  81, .42); color: #0b3619; }
+.cove-notes li.improved .tag { background: rgba(10, 186, 245, .42); color: #0b3a4b; }
+@media (prefers-color-scheme: dark) {
+  .cove-notes li.added .tag { background: rgba(255, 156,  26, .80); color: #fbf5ed; }
+  .cove-notes li.fixed .tag { background: rgba(  0, 184,  61, .52); color: #d4eddd; }
+  .cove-notes li.improved .tag { background: rgba(0, 184, 245, .52); color: #d4eaf1; }
+}
+.cove-notes code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+                   font-size: .93em; }
+.cove-notes kbd { display: inline-block; min-width: 1.5em; padding: 0 calc(.3em - 1px); margin: 0 1px;
+                  border: 1px solid #dcdcdc; border-bottom: 1.5px solid #c6c6c6; border-radius: 5px;
+                  background: #fff;
+                  font: 500 .8em/1.45 -apple-system, BlinkMacSystemFont, sans-serif;
+                  text-align: center; vertical-align: .08em; box-sizing: border-box; }
+@media (prefers-color-scheme: dark) {
+  .cove-notes kbd { background: #292929; border-color: #3e3e3e; border-bottom-color: #333; }
+}
+.cove-log h2 { margin: 16px 0 3px; letter-spacing: -0.014em;
+               font: 600 15px/1.3 "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif; }
+.cove-log h2 .v { display: inline-block; box-sizing: border-box;
+                  min-width: 75px; padding: 0 8px 0 6px; }
+.cove-log h2 .when { letter-spacing: -0.014em; opacity: .6;
+                     font: 400 11px/1.3 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; }
+.cove-log > :first-child { margin-top: 0; }
+</style>
+<div class="cove-log">
+  <h2><span class="v">0.24</span><span class="when">December 8, 2026</span></h2>
+  <ul class="cove-notes">
+    <li class="added"><span class="tag">Added</span>Mermaid diagrams in chats and Markdown previews</li>
+    <li class="added"><span class="tag">Added</span>Inline git blame on the current line, toggled by <kbd>⌥</kbd><kbd>⌘</kbd><kbd>B</kbd></li>
+    <li class="improved"><span class="tag">Improved</span>Diffs pair renamed files and edited lines side by side</li>
+    <li class="added"><span class="tag">Added</span>Conflicts compare side by side, sides in teal and violet</li>
+    <li class="improved"><span class="tag">Improved</span>Diff hunk headers draw as one band across the pane</li>
+    <li class="added"><span class="tag">Added</span>Accent color choice for Vivid and Vibrant themes</li>
+    <li class="improved"><span class="tag">Improved</span>Vivid reads clearer in diffs, tabs, Settings, and sheets</li>
+    <li class="improved"><span class="tag">Improved</span>Popovers, find fields, and controls take the theme&#x27;s accent</li>
+    <li class="added"><span class="tag">Added</span>Find in HTML and SVG previews</li>
+    <li class="added"><span class="tag">Added</span>SVG files open in a fitting, zoomable preview</li>
+    <li class="added"><span class="tag">Added</span>Hover docs page through overloaded signatures</li>
+    <li class="added"><span class="tag">Added</span>Codex visuals show as preview cards in chats</li>
+    <li class="added"><span class="tag">Added</span>Codex subagents show how long they ran</li>
+    <li class="improved"><span class="tag">Improved</span>Context gauges measure toward auto-compaction and show it running</li>
+    <li class="added"><span class="tag">Added</span><kbd>⌥</kbd><kbd>⌘</kbd><kbd>V</kbd> pastes clipboard images into chats</li>
+    <li class="added"><span class="tag">Added</span>Quick Open in standalone windows</li>
+    <li class="added"><span class="tag">Added</span>Stash count in the Source Control window</li>
+    <li class="improved"><span class="tag">Improved</span>Closed diff tabs reopen, deleted files&#x27; included</li>
+    <li class="improved"><span class="tag">Improved</span>Staging, discarding, committing, and fetching settle faster</li>
+    <li class="improved"><span class="tag">Improved</span>Diff word highlights are subtler and more precise</li>
+    <li class="improved"><span class="tag">Improved</span>Wide diff files scroll sideways on their own</li>
+    <li class="improved"><span class="tag">Improved</span>Editor and diff swipes lock to their first direction</li>
+    <li class="improved"><span class="tag">Improved</span>Diff folds survive restarts</li>
+    <li class="improved"><span class="tag">Improved</span>Chats keep their own transcript detail level</li>
+    <li class="improved"><span class="tag">Improved</span>Sent messages color their slash commands</li>
+    <li class="improved"><span class="tag">Improved</span>Token usage hidden from chat status by default</li>
+    <li class="improved"><span class="tag">Improved</span>Co-author menus list people from recent workspaces</li>
+    <li class="improved"><span class="tag">Improved</span>Git actions ask to save unsaved tabs first</li>
+    <li class="improved"><span class="tag">Improved</span>Opened files fill a blank tab or window instead of adding one</li>
+    <li class="improved"><span class="tag">Improved</span>Composer selections survive tab switches</li>
+    <li class="improved"><span class="tag">Improved</span>The assistant glyph springs back after a drag</li>
+    <li class="improved"><span class="tag">Improved</span>Grouped tool runs sit in a quiet outline</li>
+    <li class="improved"><span class="tag">Improved</span>Diagnostic hovers fold their candidate notes</li>
+    <li class="improved"><span class="tag">Improved</span><kbd>⌘</kbd><kbd>0</kbd> toggles image zoom</li>
+    <li class="improved"><span class="tag">Improved</span>Tidier View and Editor menus</li>
+    <li class="improved"><span class="tag">Improved</span>Editor corner pills highlight on hover</li>
+    <li class="improved"><span class="tag">Improved</span>Tab strips hold still on close</li>
+    <li class="improved"><span class="tag">Improved</span>Diff find marks its current hit in yellow</li>
+    <li class="improved"><span class="tag">Improved</span>Git hover cards show shorter dates</li>
+    <li class="improved"><span class="tag">Improved</span>Scrolling over a short draft scrolls the chat</li>
+    <li class="improved"><span class="tag">Improved</span>Question card titles are selectable</li>
+    <li class="improved"><span class="tag">Improved</span>Codex replies keep a blank line between messages</li>
+    <li class="improved"><span class="tag">Improved</span>Markdown preview images draw without borders</li>
+    <li class="added"><span class="tag">Added</span>File icon for .diff and .patch</li>
+    <li class="fixed"><span class="tag">Fixed</span><kbd>⌘</kbd><kbd>W</kbd> closes tabs still loading or failed</li>
+    <li class="fixed"><span class="tag">Fixed</span>Find shortcuts work in chats and previews before the find bar opens</li>
+    <li class="fixed"><span class="tag">Fixed</span>Dotted method calls in chats no longer become links</li>
+    <li class="fixed"><span class="tag">Fixed</span>Tabs drop onto image and binary panes</li>
+    <li class="fixed"><span class="tag">Fixed</span>Chats following the bottom stay there after reloads and resizes</li>
+    <li class="fixed"><span class="tag">Fixed</span>Hover cards near pane edges show again</li>
+    <li class="fixed"><span class="tag">Fixed</span>Git blame keeps its attribution in CRLF files</li>
+    <li class="fixed"><span class="tag">Fixed</span>Composer overscroll no longer flickers</li>
+    <li class="fixed"><span class="tag">Fixed</span>RuboCop runs where its server can&#x27;t start</li>
+  </ul>
+  <h2><span class="v">0.23</span><span class="when">December 2, 2026</span></h2>
+  <ul class="cove-notes">
+    <li class="added"><span class="tag">Added</span>Resolving merge conflicts in the editor, conflict by conflict</li>
+    <li class="added"><span class="tag">Added</span>Vivid and Vibrant themes, tinted by the system accent</li>
+    <li class="improved"><span class="tag">Improved</span>Theme accents color the whole app, links their own</li>
+    <li class="added"><span class="tag">Added</span>Codex chats switch accounts without leaving the thread</li>
+    <li class="added"><span class="tag">Added</span>Reopen Closed Window on <kbd>⇧</kbd><kbd>⌘</kbd><kbd>T</kbd></li>
+    <li class="added"><span class="tag">Added</span>Open Recent Chat in the File menu</li>
+    <li class="added"><span class="tag">Added</span>Send Later, Send in New Session, and Send Immediately for chats</li>
+    <li class="added"><span class="tag">Added</span>Pull request and commit links open as diffs, from Quick Open too</li>
+    <li class="improved"><span class="tag">Improved</span>Git operations no longer hold up the window</li>
+    <li class="added"><span class="tag">Added</span>Codex-generated images show in chats</li>
+    <li class="improved"><span class="tag">Improved</span>Chat prose takes the theme&#x27;s code, link, and reasoning colors</li>
+    <li class="improved"><span class="tag">Improved</span>GitHub issue links in chats shorten to #123</li>
+    <li class="added"><span class="tag">Added</span><kbd>⌃</kbd><kbd>⌘</kbd><kbd>↑</kbd> and <kbd>⌃</kbd><kbd>⌘</kbd><kbd>↓</kbd> move lines</li>
+    <li class="added"><span class="tag">Added</span><kbd>⌘</kbd><kbd>↑</kbd>, <kbd>⌘</kbd><kbd>↓</kbd>, <kbd>Home</kbd>, and <kbd>End</kbd> in previews, <kbd>⇧</kbd> selecting</li>
+    <li class="added"><span class="tag">Added</span><kbd>⇞</kbd> and <kbd>⇟</kbd> page through chats</li>
+    <li class="improved"><span class="tag">Improved</span>Unsaved tabs show a leading dot</li>
+    <li class="improved"><span class="tag">Improved</span>Closing a folderless window&#x27;s last tab closes the window</li>
+    <li class="improved"><span class="tag">Improved</span>Diffs place changes as git does, beside their removals</li>
+    <li class="improved"><span class="tag">Improved</span>Diff file header menus open files, diffs, and history</li>
+    <li class="improved"><span class="tag">Improved</span><kbd>⇧</kbd><em>-click</em> on diff file headers folds every file</li>
+    <li class="improved"><span class="tag">Improved</span>Model menus tuck older versions into submenus</li>
+    <li class="improved"><span class="tag">Improved</span>Restored tabs whose file is gone stay open as placeholders</li>
+    <li class="improved"><span class="tag">Improved</span>Web previews switch back instantly, in their own colors</li>
+    <li class="improved"><span class="tag">Improved</span>Assistant cards draw real glass</li>
+    <li class="improved"><span class="tag">Improved</span>Sidebar headings fold with Finder-style chevrons</li>
+    <li class="improved"><span class="tag">Improved</span>Source Control returns to each branch&#x27;s last selected commit</li>
+    <li class="improved"><span class="tag">Improved</span>Codex sign-in offers a device code and names accounts by plan</li>
+    <li class="improved"><span class="tag">Improved</span>Chat messaging and notifications are always on</li>
+    <li class="improved"><span class="tag">Improved</span>Running commands always confirm before closing</li>
+    <li class="improved"><span class="tag">Improved</span>Tidier File, View, and Source Control menus</li>
+    <li class="improved"><span class="tag">Improved</span>Panes lay out their content while a drag holds still</li>
+    <li class="improved"><span class="tag">Improved</span>Markdown code blocks sit on a faint band</li>
+    <li class="improved"><span class="tag">Improved</span>Hover docs hang list bullets and badge their flags</li>
+    <li class="improved"><span class="tag">Improved</span>Scrollers flash on keyboard jumps</li>
+    <li class="improved"><span class="tag">Improved</span>Collapsed panes count their hidden tabs as +N more</li>
+    <li class="improved"><span class="tag">Improved</span>Pane title clicks scroll their tab into view</li>
+    <li class="improved"><span class="tag">Improved</span>Slash command recents expire when unused</li>
+    <li class="added"><span class="tag">Added</span><kbd>⌥</kbd><kbd>⌘</kbd><kbd>,</kbd> opens Assistant Settings…</li>
+    <li class="added"><span class="tag">Added</span><kbd>⌘</kbd><em>-click</em> on image tabs opens the image preview window</li>
+    <li class="fixed"><span class="tag">Fixed</span>Context gauges show usage from the first turn</li>
+    <li class="fixed"><span class="tag">Fixed</span>Claude replies survive background task timeouts</li>
+    <li class="fixed"><span class="tag">Fixed</span>Settings, image preview, and update windows open over fullscreen workspaces</li>
+    <li class="fixed"><span class="tag">Fixed</span>HTML previews overscroll in their page&#x27;s color</li>
+    <li class="fixed"><span class="tag">Fixed</span>Out-of-quota notices drop resets already redeemed</li>
+  </ul>
+</div>
+]]></description>
+            <enclosure url="https://covecode.app/Cove-0.24.zip" length="29553966" type="application/octet-stream" sparkle:edSignature="GeUAdTt3FiOLnMVuj6XX/nl3UlPCTFyhR/TXNjbBwNgMpBd+20JdLl1kk9RcHKS4fchDNlKIqx0vf5o1JaVVCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://covecode.app/Cove11635-11050.delta" sparkle:deltaFrom="11050" length="6003674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MKcYZEdt5vYQLQOb1nK9SYyBGR5riX2ip3toPdHIZRZhsk12bNFKQvnzUTxOwaR1g+eah3TgZal7PkwZbpSLCQ=="/>
+                <enclosure url="https://covecode.app/Cove11635-10636.delta" sparkle:deltaFrom="10636" length="7365670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O1knSPHV7Hovaa8qwW4S66gW1xrmG0OZ3tfrfcPqgenHZCLpVrehSEIqmywpOzh8X+XO22T9qHTvTe1GfXzBAA=="/>
+                <enclosure url="https://covecode.app/Cove11635-10166.delta" sparkle:deltaFrom="10166" length="8373298" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PjWJvSCtQD4ZAhvnhDiqjW17EQ8knq3KmL3keuanevuSRnPKX3nRQyqsfN77jis9+LVGgbn1wCjr+AOkla8aCw=="/>
+                <enclosure url="https://covecode.app/Cove11635-10139.delta" sparkle:deltaFrom="10139" length="8577742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZsfXl50Dp9OusHFiRe5hWYW4N1jQg8w3txdIUSKuKxwq0lvkwQCf7+JE+ib8zevZYgikVPrv94/h0pL1SHAGBA=="/>
+                <enclosure url="https://covecode.app/Cove11635-9808.delta" sparkle:deltaFrom="9808" length="9742846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Km8jt5o8Nv583QqnAGbBPQbKlIknj2Ae9obI+Cy9EFMoHvyypJAqq9Fx8Co8FPUsb1lJw1RSBl4rvuMA9PbJCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.23</title>
             <pubDate>Wed, 02 Dec 2026 12:27:29 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://covecode.app/release-notes</sparkle:fullReleaseNotesLink>
@@ -1452,188 +1615,6 @@
                 <enclosure url="https://covecode.app/Cove7342-5198.delta" sparkle:deltaFrom="5198" length="10672698" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="m1RfYkNDFqKd+l2NsSihHDOIRwOKNmtiVOkv8K8hNcTRjZY0wzodEOT7QUOPAk5+Rr14/6Zai+L2DDdyLEUVAA=="/>
                 <enclosure url="https://covecode.app/Cove7342-5003.delta" sparkle:deltaFrom="5003" length="11783794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Ms97JvCxCaEgq6552TjTc1qeH5db/Vfxtvp7zriQRY3dNAbXv+j9a9F7watKSVZnfLeFcazaThCa6fV3vJO2CA=="/>
                 <enclosure url="https://covecode.app/Cove7342-4612.delta" sparkle:deltaFrom="4612" length="11946982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bezMNYWLrXMAF1TyhAHlLeckuN5eQy/HHkpEtnpdphxQrmfRYTCxDuhIaWBCbyj+Ke44oQnW7TkKkkNYIPrNBA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.16</title>
-            <pubDate>Tue, 20 Oct 2026 04:37:55 +0200</pubDate>
-            <sparkle:fullReleaseNotesLink>https://covecode.app/release-notes</sparkle:fullReleaseNotesLink>
-            <sparkle:version>7324</sparkle:version>
-            <sparkle:shortVersionString>0.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>
-.cove-notes { margin: 0; padding: 0; list-style: none;
-              font: 13px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
-              color: color-mix(in srgb, currentColor 90%, transparent); }
-.cove-notes li { position: relative; margin: 0 0 8px; padding-left: 75px; }
-.cove-notes .tag {
-  position: absolute; left: 0; top: 1px; padding: 1px 7px 2px; border-radius: 999px;
-  font-size: 10.5px; font-weight: 600; line-height: 1.44; letter-spacing: -0.005em;
-  white-space: nowrap; box-sizing: border-box; min-width: 50.5px; text-align: center;
-}
-.cove-notes li:is(.added, .fixed) .tag { letter-spacing: 0.01em; }
-.cove-notes li.added .tag { min-width: 54px; }
-.cove-notes li.improved .tag { letter-spacing: -0.02em; padding-inline: 6px; }
-.cove-notes li.added .tag { background: rgba(255, 144,   0, .59); color: #472b07; }
-.cove-notes li.fixed .tag { background: rgba( 30, 184,  81, .42); color: #0b3619; }
-.cove-notes li.improved .tag { background: rgba(10, 186, 245, .42); color: #0b3a4b; }
-@media (prefers-color-scheme: dark) {
-  .cove-notes li.added .tag { background: rgba(255, 156,  26, .80); color: #fbf5ed; }
-  .cove-notes li.fixed .tag { background: rgba(  0, 184,  61, .52); color: #d4eddd; }
-  .cove-notes li.improved .tag { background: rgba(0, 184, 245, .52); color: #d4eaf1; }
-}
-.cove-notes code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
-                   font-size: .93em; }
-.cove-log h2 { margin: 16px 0 6px; letter-spacing: -0.014em;
-               font: 600 15px/1.3 "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif; }
-.cove-log h2 .v { display: inline-block; box-sizing: border-box;
-                  min-width: 75px; padding-right: 8px; }
-.cove-log h2 .when { letter-spacing: -0.014em; opacity: .6;
-                     font: 400 11px/1.3 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; }
-.cove-log > :first-child { margin-top: 0; }
-</style>
-<div class="cove-log">
-  <h2><span class="v">0.16</span><span class="when">October 20, 2026</span></h2>
-  <ul class="cove-notes">
-    <li class="added"><span class="tag">Added</span>GitHub issue and PR references in chats hover to their cards</li>
-    <li class="added"><span class="tag">Added</span>TypeScript 7 serves .gjs and .gts files</li>
-    <li class="added"><span class="tag">Added</span>The assistant shows files in the editor, rendered, or as a diff</li>
-    <li class="added"><span class="tag">Added</span>Prompt ticks beside chat scrollers, stepped by ⌃⌘↑ and ⌃⌘↓</li>
-    <li class="added"><span class="tag">Added</span>Hex colors in chats hover to a swatch</li>
-    <li class="added"><span class="tag">Added</span>Return, paste, and Re-Indent Lines (⌃I) indent like each language&#x27;s formatter</li>
-    <li class="improved"><span class="tag">Improved</span>File icons for C, C++, Go, Java, PHP, Lua, SQL, and more</li>
-    <li class="improved"><span class="tag">Improved</span>Terminals scroll smoothly by trackpad</li>
-    <li class="added"><span class="tag">Added</span>New themes, from GitHub to Gruvbox, each in light and dark</li>
-    <li class="added"><span class="tag">Added</span>Untitled buffers color as the language their text looks like</li>
-    <li class="added"><span class="tag">Added</span>Markdown lists and quotes continue on Return and renumber</li>
-    <li class="added"><span class="tag">Added</span>Ruby blocks get their end as they open</li>
-    <li class="added"><span class="tag">Added</span>Image previews step through every image in the chat</li>
-    <li class="added"><span class="tag">Added</span>Codex sub-agents draw as agent cards</li>
-    <li class="added"><span class="tag">Added</span>Tab double-clicks expand their pane, as does ⌃⌘↩</li>
-    <li class="improved"><span class="tag">Improved</span>Shell commands in chats get plain-language titles</li>
-    <li class="improved"><span class="tag">Improved</span>WebFetch and WebSearch results render as markdown and links</li>
-    <li class="improved"><span class="tag">Improved</span>Subagent cards show their prompt and link to the report</li>
-    <li class="improved"><span class="tag">Improved</span>Chats, editors, and terminals scroll and type smoother</li>
-    <li class="added"><span class="tag">Added</span>Queued messages can pause the queue before or after them</li>
-    <li class="added"><span class="tag">Added</span>Executables dropped on the Tasks list become tasks</li>
-    <li class="added"><span class="tag">Added</span>Deno, Yarn PnP, and monorepo projects get the right TypeScript server</li>
-    <li class="added"><span class="tag">Added</span>View ▸ Files (⇧⌘E) reveals the current file in the sidebar</li>
-    <li class="added"><span class="tag">Added</span>Mouse buttons navigate back and forward, and middle-click closes tabs</li>
-    <li class="added"><span class="tag">Added</span>⌥⎋ and F5 open completion</li>
-    <li class="improved"><span class="tag">Improved</span>Plan cards resize from their top edge and drag into any pane</li>
-    <li class="improved"><span class="tag">Improved</span>Typed brackets, quotes, <code>*</code>, and <code>_</code> wrap a selection</li>
-    <li class="improved"><span class="tag">Improved</span>@, /, and $ menus answer typos with near matches</li>
-    <li class="improved"><span class="tag">Improved</span>Clicking a commit SHA opens Repository on it</li>
-    <li class="improved"><span class="tag">Improved</span>Removed lines in diffs are selectable</li>
-    <li class="improved"><span class="tag">Improved</span>Repository shows submodules and shallow boundaries</li>
-    <li class="added"><span class="tag">Added</span>Turns a restart cut off offer Retry</li>
-    <li class="added"><span class="tag">Added</span>Chat sidebar rows count their open cards</li>
-    <li class="added"><span class="tag">Added</span>Queued messages wait out a quota refusal and send at reset</li>
-    <li class="added"><span class="tag">Added</span>Failed or signed-out MCP servers get a card with sign-in</li>
-    <li class="added"><span class="tag">Added</span>Language servers restart after a crash, or by Restart Language Server</li>
-    <li class="added"><span class="tag">Added</span>Workspaces pin the Python environment their tools run from</li>
-    <li class="added"><span class="tag">Added</span>An Updates section in Settings</li>
-    <li class="improved"><span class="tag">Improved</span>Shortcuts work on AZERTY, Dvorak, and non-Latin layouts</li>
-    <li class="improved"><span class="tag">Improved</span>Input methods compose properly in the editor and composer</li>
-    <li class="improved"><span class="tag">Improved</span>Toggle Block Comment moves to ⌥⌘/, Format Document to ⇧⌥⌘F</li>
-    <li class="improved"><span class="tag">Improved</span>Git syncs time out with a Stop, and failures say why</li>
-    <li class="improved"><span class="tag">Improved</span>Fast mode and permission rules apply without restarting chats</li>
-    <li class="improved"><span class="tag">Improved</span>Chat selectors fold into a ⋯ menu in narrow panes</li>
-    <li class="improved"><span class="tag">Improved</span>Queues past three messages draw as a stack</li>
-    <li class="improved"><span class="tag">Improved</span>The find bar grows with long queries</li>
-    <li class="improved"><span class="tag">Improved</span>Replace All folds into a split Replace button</li>
-    <li class="improved"><span class="tag">Improved</span>Clicking anywhere on a hunk row expands it</li>
-    <li class="improved"><span class="tag">Improved</span>Triple-click selects a whole code block in chats</li>
-    <li class="improved"><span class="tag">Improved</span>Space toggles a Source Control row&#x27;s staged tick</li>
-    <li class="improved"><span class="tag">Improved</span>⌘↑ and ⌘↓ at the draft&#x27;s ends scroll the chat</li>
-    <li class="improved"><span class="tag">Improved</span>Drag selections autoscroll in editors and diffs</li>
-    <li class="improved"><span class="tag">Improved</span>⇧Return adds a newline in plan and question card fields</li>
-    <li class="improved"><span class="tag">Improved</span>Saves keep extended attributes and symlinks, and ask over read-only files</li>
-    <li class="improved"><span class="tag">Improved</span>Formatters honor their ignore files and excludes</li>
-    <li class="improved"><span class="tag">Improved</span>Settings reopens on the last viewed section</li>
-    <li class="improved"><span class="tag">Improved</span>Quick Open says when its results are limited</li>
-    <li class="added"><span class="tag">Added</span>Untrusted folders run no project tools until trusted</li>
-    <li class="added"><span class="tag">Added</span>Files keep their encoding, with File ▸ Reopen with Encoding</li>
-    <li class="added"><span class="tag">Added</span>Codex signs in with an API key</li>
-    <li class="added"><span class="tag">Added</span>Images already in a chat warn before attaching again</li>
-    <li class="added"><span class="tag">Added</span>Cove offers to move itself to Applications</li>
-    <li class="improved"><span class="tag">Improved</span>Git, diff, and Tasks icons have tooltips</li>
-    <li class="fixed"><span class="tag">Fixed</span>An inherited <code>ANTHROPIC_API_KEY</code> no longer bills every account</li>
-    <li class="fixed"><span class="tag">Fixed</span>Line-ending and LFS files no longer show as all changed</li>
-    <li class="fixed"><span class="tag">Fixed</span>Diffs ignore external diff tools, textconv, and <code>color.ui=always</code></li>
-    <li class="fixed"><span class="tag">Fixed</span>Chats waiting on a card no longer block quitting</li>
-    <li class="fixed"><span class="tag">Fixed</span>Very narrow panes no longer hang text wrapping</li>
-    <li class="fixed"><span class="tag">Fixed</span>Version-manager shims no longer break Claude or Codex</li>
-    <li class="fixed"><span class="tag">Fixed</span>Ruby LSP follows edits, renames, and moves made in Cove</li>
-    <li class="fixed"><span class="tag">Fixed</span>Format on save writes the tab the save started from</li>
-    <li class="fixed"><span class="tag">Fixed</span>Save As and rename re-detect a file&#x27;s language</li>
-    <li class="fixed"><span class="tag">Fixed</span>Rapid Source Control staging ticks no longer get lost</li>
-    <li class="fixed"><span class="tag">Fixed</span>Files caught mid-rewrite no longer load half-written</li>
-    <li class="fixed"><span class="tag">Fixed</span>Stalled clones report instead of hanging</li>
-    <li class="fixed"><span class="tag">Fixed</span>Terminals keep a custom ZDOTDIR&#x27;s .zshrc and .zprofile</li>
-    <li class="fixed"><span class="tag">Fixed</span>Closing a terminal tab hangs up its shell</li>
-    <li class="fixed"><span class="tag">Fixed</span>Programs run in Cove can ask for the mic and camera</li>
-    <li class="fixed"><span class="tag">Fixed</span><code>cove -w</code> no longer crashes when its window closes</li>
-    <li class="fixed"><span class="tag">Fixed</span>Tooltips no longer close while a chat streams</li>
-  </ul>
-  <h2><span class="v">0.15</span><span class="when">September 27, 2026</span></h2>
-  <ul class="cove-notes">
-    <li class="added"><span class="tag">Added</span>nginx configs get coloring, hovers, completion, and ⌘-click</li>
-    <li class="added"><span class="tag">Added</span>GitHub Actions workflows get hovers and completion</li>
-    <li class="added"><span class="tag">Added</span>oxlint, stylelint, ember-template-lint, and shellcheck lint alongside ESLint</li>
-    <li class="added"><span class="tag">Added</span>Working chats shimmer in their tab and sidebar row</li>
-    <li class="improved"><span class="tag">Improved</span>Chats awaiting an answer wear an amber gradient</li>
-    <li class="added"><span class="tag">Added</span>Commit lists show author avatars and co-authors</li>
-    <li class="added"><span class="tag">Added</span>Diffs can hide whitespace, from the facts pill</li>
-    <li class="added"><span class="tag">Added</span>The chat sidebar filter searches each chat&#x27;s first message</li>
-    <li class="added"><span class="tag">Added</span>oxfmt formats on save where it takes the file</li>
-    <li class="added"><span class="tag">Added</span>Vue files get syntax coloring</li>
-    <li class="added"><span class="tag">Added</span>TypeScript 7 projects run their own tsc language server</li>
-    <li class="added"><span class="tag">Added</span>Repository tag actions, with a confirm before deleting</li>
-    <li class="added"><span class="tag">Added</span>Source Control has its own section for conflicts</li>
-    <li class="added"><span class="tag">Added</span>SHAs in chat prose hover to their commit</li>
-    <li class="improved"><span class="tag">Improved</span>Source Control pins the branch above the list, with Browse Repository</li>
-    <li class="improved"><span class="tag">Improved</span>Diverged branches offer Rebase… rather than a Pull that can&#x27;t fast-forward</li>
-    <li class="improved"><span class="tag">Improved</span>Merges, cherry-picks, and reverts prefill the commit message</li>
-    <li class="improved"><span class="tag">Improved</span>Thinking mode lifts reasoning out of its card</li>
-    <li class="improved"><span class="tag">Improved</span>Suggestion cards fold to a bar and step between suggestions</li>
-    <li class="improved"><span class="tag">Improved</span>Format on save touches only the lines it changes</li>
-    <li class="improved"><span class="tag">Improved</span>Jumps to a line or search hit land clear of the toolbar</li>
-    <li class="improved"><span class="tag">Improved</span>Tabs reopen at the same text, not the same pixel offset</li>
-    <li class="improved"><span class="tag">Improved</span>Lint rules link to their docs</li>
-    <li class="improved"><span class="tag">Improved</span>Wake-ups and cron jobs share one schedule list</li>
-    <li class="improved"><span class="tag">Improved</span>Tab bulk closes live in a Close Multiple submenu</li>
-    <li class="improved"><span class="tag">Improved</span>The find bar folds its controls in narrow panes</li>
-    <li class="improved"><span class="tag">Improved</span>Summary leads the transcript view modes</li>
-    <li class="improved"><span class="tag">Improved</span>The editor mode toggle reads File, Diff, Preview</li>
-    <li class="improved"><span class="tag">Improved</span>Elapsed times show hours past the hour mark</li>
-    <li class="improved"><span class="tag">Improved</span>Chat times follow the system&#x27;s time format</li>
-    <li class="improved"><span class="tag">Improved</span>Quota notices come once per burst, with a Resume</li>
-    <li class="improved"><span class="tag">Improved</span>Chats, tab switches, and the sidebar toggle run smoother</li>
-    <li class="improved"><span class="tag">Improved</span>Closed windows give their memory back at once</li>
-    <li class="improved"><span class="tag">Improved</span>⌥⌘. opens About, ⌥⌘, opens Settings ▸ Assistant</li>
-    <li class="fixed"><span class="tag">Fixed</span>Stopped turns read interrupted, not as an error</li>
-    <li class="fixed"><span class="tag">Fixed</span>Cron jobs and wake-ups due mid-turn still fire</li>
-    <li class="fixed"><span class="tag">Fixed</span>Rejecting a plan the agent started leaves plan mode</li>
-    <li class="fixed"><span class="tag">Fixed</span>Renaming a change edits its own row, not the one above</li>
-    <li class="fixed"><span class="tag">Fixed</span>Search results follow saves and edits in place</li>
-    <li class="fixed"><span class="tag">Fixed</span>Hover popovers no longer steal focus from the editor</li>
-    <li class="fixed"><span class="tag">Fixed</span>Code blocks size emoji as two cells</li>
-    <li class="fixed"><span class="tag">Fixed</span>Paragraphs after nested list items belong to the outer item</li>
-    <li class="fixed"><span class="tag">Fixed</span>The block caret in the terminal shows its character in white</li>
-    <li class="fixed"><span class="tag">Fixed</span>Terminal selections move one row when a line is trimmed</li>
-    <li class="fixed"><span class="tag">Fixed</span>TypeScript hovers stop showing a bare any for unknown names</li>
-  </ul>
-</div>
-]]></description>
-            <enclosure url="https://covecode.app/Cove-0.16.zip" length="20697305" type="application/octet-stream" sparkle:edSignature="f7V4GHQiScGDLHWwcoNq1tY+R/2keckzRoBmrJZFbuKy24PAQIVy+BD0fY2T4YfMI7PhHlbdC4/bvdCjhhpODQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://covecode.app/Cove7324-5625.delta" sparkle:deltaFrom="5625" length="8511902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="z0mU0BMIYWLRjp8lT7Xgye2fiThgSEMb+TwFlYgVnW7bwOhlXYHQwOpnulggnZxWDYkFes//DPUgPPrxIVnfDQ=="/>
-                <enclosure url="https://covecode.app/Cove7324-5198.delta" sparkle:deltaFrom="5198" length="10659222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+vjrVau6q4zwtoc/HibyL1G9T9Szq481NU4RNUqmbulJ68vGp+SlD2gMVRyrpXQUApxuOdhomeQB/eKT6rOFDw=="/>
-                <enclosure url="https://covecode.app/Cove7324-5003.delta" sparkle:deltaFrom="5003" length="11778910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="d28IuTGBbBh+yuX7FTcYATBidpGlpQvG6wJNLtuwq/lHomZHJVgh5NRefgMbbXDc8cxN/QaFRLhJziDF8sqkBw=="/>
-                <enclosure url="https://covecode.app/Cove7324-4612.delta" sparkle:deltaFrom="4612" length="11929822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vX9hIdi/WjkKJqdElx7HJo/pjJZt+As/3MTCIrO6YZSe7IVBacGLC8sBoFca+YXjUXp+vV4Dnifq7W3udZVxAA=="/>
-                <enclosure url="https://covecode.app/Cove7324-4421.delta" sparkle:deltaFrom="4421" length="11969214" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oj09WoxxqSiEBqfinAZIF3brPifwKcwGoCRqivEpsZEGn2VJ8f8wtcJ0RNyBYy/I3squp6k8eh/V0oZ3nUn4AA=="/>
             </sparkle:deltas>
         </item>
     </channel>
