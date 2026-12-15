@@ -1,0 +1,135 @@
+<style>
+.cove-log { box-sizing: border-box; max-width: 680px; margin: 0 auto; padding: 6px 16px; }
+.cove-notes { margin: 0; padding: 0; list-style: none;
+              font: 13px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+              color: color-mix(in srgb, currentColor 90%, transparent); }
+.cove-notes li { position: relative; margin: 0 0 8px; padding-left: 75px; }
+.cove-notes .tag {
+  position: absolute; left: 0; top: 1px; padding: 1px 7px 2px; border-radius: 999px;
+  font-size: 10.5px; font-weight: 600; line-height: 1.44; letter-spacing: -0.005em;
+  white-space: nowrap; box-sizing: border-box; min-width: 50.5px; text-align: center;
+}
+.cove-notes li:is(.added, .fixed) .tag { letter-spacing: 0.01em; }
+.cove-notes li.added .tag { min-width: 54px; }
+.cove-notes li.improved .tag { letter-spacing: -0.02em; padding-inline: 6px; }
+.cove-notes li.added .tag { background: rgba(255, 144,   0, .59); color: #472b07; }
+.cove-notes li.fixed .tag { background: rgba( 30, 184,  81, .42); color: #0b3619; }
+.cove-notes li.improved .tag { background: rgba(10, 186, 245, .42); color: #0b3a4b; }
+@media (prefers-color-scheme: dark) {
+  .cove-notes li.added .tag { background: rgba(255, 156,  26, .80); color: #fbf5ed; }
+  .cove-notes li.fixed .tag { background: rgba(  0, 184,  61, .52); color: #d4eddd; }
+  .cove-notes li.improved .tag { background: rgba(0, 184, 245, .52); color: #d4eaf1; }
+}
+.cove-notes code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+                   font-size: .93em; }
+.cove-notes kbd { display: inline-block; min-width: 1.5em; padding: 0 calc(.3em - 1px); margin: 0 1px;
+                  border: 1px solid #dcdcdc; border-bottom: 1.5px solid #c6c6c6; border-radius: 5px;
+                  background: #fff;
+                  font: 500 .8em/1.45 -apple-system, BlinkMacSystemFont, sans-serif;
+                  text-align: center; vertical-align: .08em; box-sizing: border-box; }
+@media (prefers-color-scheme: dark) {
+  .cove-notes kbd { background: #292929; border-color: #3e3e3e; border-bottom-color: #333; }
+}
+.cove-log h2 { margin: 16px 0 3px; letter-spacing: -0.014em;
+               font: 600 15px/1.3 "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif; }
+.cove-log h2 .v { display: inline-block; box-sizing: border-box;
+                  min-width: 75px; padding: 0 8px 0 6px; }
+.cove-log h2 .when { letter-spacing: -0.014em; opacity: .6;
+                     font: 400 11px/1.3 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; }
+.cove-log > :first-child { margin-top: 0; }
+</style>
+<div class="cove-log">
+  <h2><span class="v">0.25</span><span class="when">December 10, 2026</span></h2>
+  <ul class="cove-notes">
+    <li class="improved"><span class="tag">Improved</span>Diffs open side by side, wrapped, and ignoring whitespace</li>
+    <li class="added"><span class="tag">Added</span>Quick Open clones pasted repository URLs</li>
+    <li class="improved"><span class="tag">Improved</span>New and deleted files span both side by side columns</li>
+    <li class="added"><span class="tag">Added</span>Partial staging of new files</li>
+    <li class="added"><span class="tag">Added</span>Sidebar chats awaiting an answer show their card&#x27;s glyph</li>
+    <li class="improved"><span class="tag">Improved</span>Diffs pair moved and reworded lines more accurately</li>
+    <li class="improved"><span class="tag">Improved</span>Hover docs render RDoc and fold long docs behind Show more</li>
+    <li class="improved"><span class="tag">Improved</span>CLI update offers sit in chats&#x27; selector pill</li>
+    <li class="improved"><span class="tag">Improved</span>Quitting offers to wait for a running CLI update</li>
+    <li class="improved"><span class="tag">Improved</span>Inline blame glides with the current line</li>
+    <li class="improved"><span class="tag">Improved</span>Roomier diff hunks and higher-contrast file headers</li>
+    <li class="improved"><span class="tag">Improved</span>Bold Markdown headings and emphasis, diffs included</li>
+    <li class="improved"><span class="tag">Improved</span>Nested embedded languages highlight and comment correctly</li>
+    <li class="improved"><span class="tag">Improved</span>Diagnostic hovers put actions beside short messages</li>
+    <li class="improved"><span class="tag">Improved</span>Codex account switches hold messages sent meanwhile</li>
+    <li class="improved"><span class="tag">Improved</span>Terminal selections show in higher contrast</li>
+    <li class="improved"><span class="tag">Improved</span>Terminal tabs show their folder path where it fits</li>
+    <li class="improved"><span class="tag">Improved</span>Chat selections start from below the last message</li>
+    <li class="improved"><span class="tag">Improved</span>Claude usage reset times link to the usage page</li>
+    <li class="improved"><span class="tag">Improved</span>The Source Control window starts fresh after an hour away</li>
+    <li class="improved"><span class="tag">Improved</span>Commit titles wrap at words in roomier popovers</li>
+    <li class="added"><span class="tag">Added</span>Patch preview file headers copy their path</li>
+    <li class="improved"><span class="tag">Improved</span>Two-tone hunk icon for .diff and .patch files</li>
+    <li class="improved"><span class="tag">Improved</span>Vivid&#x27;s watermark looks etched into the canvas</li>
+    <li class="improved"><span class="tag">Improved</span>Sidebar secondary text tints to every theme</li>
+    <li class="improved"><span class="tag">Improved</span>Task suggestion titles are selectable</li>
+    <li class="improved"><span class="tag">Improved</span>Wider top and bottom bands for splitting panes by drop</li>
+    <li class="improved"><span class="tag">Improved</span>Truncated folder chains in the file tree keep their first folder</li>
+    <li class="improved"><span class="tag">Improved</span>Slow diffs say &quot;Reading diff…&quot; while loading</li>
+    <li class="fixed"><span class="tag">Fixed</span>Terminal links break at blank cells, not inside wide characters</li>
+    <li class="fixed"><span class="tag">Fixed</span>Chat code blocks hold still while drag-selecting</li>
+    <li class="fixed"><span class="tag">Fixed</span>Long or pasted Quick Open queries stay on one visible line</li>
+    <li class="fixed"><span class="tag">Fixed</span>Cloned repositories open their README with the tree at the top</li>
+    <li class="fixed"><span class="tag">Fixed</span>Menu rows over a neighboring pill take the click</li>
+  </ul>
+  <h2><span class="v">0.24</span><span class="when">December 8, 2026</span></h2>
+  <ul class="cove-notes">
+    <li class="added"><span class="tag">Added</span>Mermaid diagrams in chats and Markdown previews</li>
+    <li class="added"><span class="tag">Added</span>Inline git blame on the current line, toggled by <kbd>⌥</kbd><kbd>⌘</kbd><kbd>B</kbd></li>
+    <li class="improved"><span class="tag">Improved</span>Diffs pair renamed files and edited lines side by side</li>
+    <li class="added"><span class="tag">Added</span>Conflicts compare side by side, sides in teal and violet</li>
+    <li class="improved"><span class="tag">Improved</span>Diff hunk headers draw as one band across the pane</li>
+    <li class="added"><span class="tag">Added</span>Accent color choice for Vivid and Vibrant themes</li>
+    <li class="improved"><span class="tag">Improved</span>Vivid reads clearer in diffs, tabs, Settings, and sheets</li>
+    <li class="improved"><span class="tag">Improved</span>Popovers, find fields, and controls take the theme&#x27;s accent</li>
+    <li class="added"><span class="tag">Added</span>Find in HTML and SVG previews</li>
+    <li class="added"><span class="tag">Added</span>SVG files open in a fitting, zoomable preview</li>
+    <li class="added"><span class="tag">Added</span>Hover docs page through overloaded signatures</li>
+    <li class="added"><span class="tag">Added</span>Codex visuals show as preview cards in chats</li>
+    <li class="added"><span class="tag">Added</span>Codex subagents show how long they ran</li>
+    <li class="improved"><span class="tag">Improved</span>Context gauges measure toward auto-compaction and show it running</li>
+    <li class="added"><span class="tag">Added</span><kbd>⌥</kbd><kbd>⌘</kbd><kbd>V</kbd> pastes clipboard images into chats</li>
+    <li class="added"><span class="tag">Added</span>Quick Open in standalone windows</li>
+    <li class="added"><span class="tag">Added</span>Stash count in the Source Control window</li>
+    <li class="improved"><span class="tag">Improved</span>Closed diff tabs reopen, deleted files&#x27; included</li>
+    <li class="improved"><span class="tag">Improved</span>Staging, discarding, committing, and fetching settle faster</li>
+    <li class="improved"><span class="tag">Improved</span>Diff word highlights are subtler and more precise</li>
+    <li class="improved"><span class="tag">Improved</span>Wide diff files scroll sideways on their own</li>
+    <li class="improved"><span class="tag">Improved</span>Editor and diff swipes lock to their first direction</li>
+    <li class="improved"><span class="tag">Improved</span>Diff folds survive restarts</li>
+    <li class="improved"><span class="tag">Improved</span>Chats keep their own transcript detail level</li>
+    <li class="improved"><span class="tag">Improved</span>Sent messages color their slash commands</li>
+    <li class="improved"><span class="tag">Improved</span>Token usage hidden from chat status by default</li>
+    <li class="improved"><span class="tag">Improved</span>Co-author menus list people from recent workspaces</li>
+    <li class="improved"><span class="tag">Improved</span>Git actions ask to save unsaved tabs first</li>
+    <li class="improved"><span class="tag">Improved</span>Opened files fill a blank tab or window instead of adding one</li>
+    <li class="improved"><span class="tag">Improved</span>Composer selections survive tab switches</li>
+    <li class="improved"><span class="tag">Improved</span>The assistant glyph springs back after a drag</li>
+    <li class="improved"><span class="tag">Improved</span>Grouped tool runs sit in a quiet outline</li>
+    <li class="improved"><span class="tag">Improved</span>Diagnostic hovers fold their candidate notes</li>
+    <li class="improved"><span class="tag">Improved</span><kbd>⌘</kbd><kbd>0</kbd> toggles image zoom</li>
+    <li class="improved"><span class="tag">Improved</span>Tidier View and Editor menus</li>
+    <li class="improved"><span class="tag">Improved</span>Editor corner pills highlight on hover</li>
+    <li class="improved"><span class="tag">Improved</span>Tab strips hold still on close</li>
+    <li class="improved"><span class="tag">Improved</span>Diff find marks its current hit in yellow</li>
+    <li class="improved"><span class="tag">Improved</span>Git hover cards show shorter dates</li>
+    <li class="improved"><span class="tag">Improved</span>Scrolling over a short draft scrolls the chat</li>
+    <li class="improved"><span class="tag">Improved</span>Question card titles are selectable</li>
+    <li class="improved"><span class="tag">Improved</span>Codex replies keep a blank line between messages</li>
+    <li class="improved"><span class="tag">Improved</span>Markdown preview images draw without borders</li>
+    <li class="added"><span class="tag">Added</span>File icon for .diff and .patch</li>
+    <li class="fixed"><span class="tag">Fixed</span><kbd>⌘</kbd><kbd>W</kbd> closes tabs still loading or failed</li>
+    <li class="fixed"><span class="tag">Fixed</span>Find shortcuts work in chats and previews before the find bar opens</li>
+    <li class="fixed"><span class="tag">Fixed</span>Dotted method calls in chats no longer become links</li>
+    <li class="fixed"><span class="tag">Fixed</span>Tabs drop onto image and binary panes</li>
+    <li class="fixed"><span class="tag">Fixed</span>Chats following the bottom stay there after reloads and resizes</li>
+    <li class="fixed"><span class="tag">Fixed</span>Hover cards near pane edges show again</li>
+    <li class="fixed"><span class="tag">Fixed</span>Git blame keeps its attribution in CRLF files</li>
+    <li class="fixed"><span class="tag">Fixed</span>Composer overscroll no longer flickers</li>
+    <li class="fixed"><span class="tag">Fixed</span>RuboCop runs where its server can&#x27;t start</li>
+  </ul>
+</div>

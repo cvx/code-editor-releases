@@ -1,0 +1,110 @@
+<style>
+.cove-log { box-sizing: border-box; max-width: 680px; margin: 0 auto; padding: 6px 16px; }
+.cove-notes { margin: 0; padding: 0; list-style: none;
+              font: 13px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+              color: color-mix(in srgb, currentColor 90%, transparent); }
+.cove-notes li { position: relative; margin: 0 0 8px; padding-left: 75px; }
+.cove-notes .tag {
+  position: absolute; left: 0; top: 1px; padding: 1px 7px 2px; border-radius: 999px;
+  font-size: 10.5px; font-weight: 600; line-height: 1.44; letter-spacing: -0.005em;
+  white-space: nowrap; box-sizing: border-box; min-width: 50.5px; text-align: center;
+}
+.cove-notes li:is(.added, .fixed) .tag { letter-spacing: 0.01em; }
+.cove-notes li.added .tag { min-width: 54px; }
+.cove-notes li.improved .tag { letter-spacing: -0.02em; padding-inline: 6px; }
+.cove-notes li.added .tag { background: rgba(255, 144,   0, .59); color: #472b07; }
+.cove-notes li.fixed .tag { background: rgba( 30, 184,  81, .42); color: #0b3619; }
+.cove-notes li.improved .tag { background: rgba(10, 186, 245, .42); color: #0b3a4b; }
+@media (prefers-color-scheme: dark) {
+  .cove-notes li.added .tag { background: rgba(255, 156,  26, .80); color: #fbf5ed; }
+  .cove-notes li.fixed .tag { background: rgba(  0, 184,  61, .52); color: #d4eddd; }
+  .cove-notes li.improved .tag { background: rgba(0, 184, 245, .52); color: #d4eaf1; }
+}
+.cove-notes code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+                   font-size: .93em; }
+.cove-notes kbd { display: inline-block; min-width: 1.5em; padding: 0 calc(.3em - 1px); margin: 0 1px;
+                  border: 1px solid #dcdcdc; border-bottom: 1.5px solid #c6c6c6; border-radius: 5px;
+                  background: #fff;
+                  font: 500 .8em/1.45 -apple-system, BlinkMacSystemFont, sans-serif;
+                  text-align: center; vertical-align: .08em; box-sizing: border-box; }
+@media (prefers-color-scheme: dark) {
+  .cove-notes kbd { background: #292929; border-color: #3e3e3e; border-bottom-color: #333; }
+}
+.cove-log h2 { margin: 16px 0 3px; letter-spacing: -0.014em;
+               font: 600 15px/1.3 "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif; }
+.cove-log h2 .v { display: inline-block; box-sizing: border-box;
+                  min-width: 75px; padding: 0 8px 0 6px; }
+.cove-log h2 .when { letter-spacing: -0.014em; opacity: .6;
+                     font: 400 11px/1.3 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; }
+.cove-log > :first-child { margin-top: 0; }
+</style>
+<div class="cove-log">
+  <h2><span class="v">0.26.1</span><span class="when">December 15, 2026</span></h2>
+  <ul class="cove-notes">
+    <li class="improved"><span class="tag">Improved</span>Running chats tint more clearly in tabs and the sidebar</li>
+    <li class="fixed"><span class="tag">Fixed</span>Popups in background windows no longer raise them</li>
+    <li class="fixed"><span class="tag">Fixed</span>Web previews keep their selection when focus leaves</li>
+    <li class="improved"><span class="tag">Improved</span>Hover doc footers separate details with a wider gap</li>
+  </ul>
+  <h2><span class="v">0.26</span><span class="when">December 15, 2026</span></h2>
+  <ul class="cove-notes">
+    <li class="added"><span class="tag">Added</span>Remote folders over SSH, via File ▸ Open Remote Folder…</li>
+    <li class="added"><span class="tag">Added</span>Workspaces left via <kbd>⌃</kbd><kbd>R</kbd> keep running in the window</li>
+    <li class="added"><span class="tag">Added</span>A git blame column in the gutter, from Editor ▸ Git Blame</li>
+    <li class="added"><span class="tag">Added</span>Signing in to GitHub from issue hover cards</li>
+    <li class="added"><span class="tag">Added</span>Markdown previews render raw HTML, tables, and web images</li>
+    <li class="improved"><span class="tag">Improved</span>Chat notifications open their chat and badge the Dock icon</li>
+    <li class="added"><span class="tag">Added</span>Edit… in commit history turns commits back into staged changes</li>
+    <li class="added"><span class="tag">Added</span>Incoming upstream commits listed under their branch</li>
+    <li class="added"><span class="tag">Added</span>Add to .gitignore and Stop Tracking in the file tree</li>
+    <li class="added"><span class="tag">Added</span>Renaming and moving workspace folders from the sidebar title</li>
+    <li class="added"><span class="tag">Added</span>Rename Automatically (<kbd>⌥</kbd>) names chats from their content</li>
+    <li class="added"><span class="tag">Added</span>Command arguments and flags complete in the composer</li>
+    <li class="added"><span class="tag">Added</span>Task suggestions start in any pane by dragging New Session</li>
+    <li class="added"><span class="tag">Added</span>Pull request and commit links drag onto panes as diffs</li>
+    <li class="added"><span class="tag">Added</span>SSH accounts sign in to Claude with a token of their own</li>
+    <li class="improved"><span class="tag">Improved</span>The workspace picker groups worktrees and shows pending approvals</li>
+    <li class="improved"><span class="tag">Improved</span>Diffs open unified by default again</li>
+    <li class="improved"><span class="tag">Improved</span>Diff word highlights pair edited lines more accurately</li>
+    <li class="improved"><span class="tag">Improved</span>Commit pages and large diffs open and color faster</li>
+    <li class="improved"><span class="tag">Improved</span>Markdown links reach #heading anchors and reference definitions</li>
+    <li class="improved"><span class="tag">Improved</span>Stash rows show their summary, branch, and date</li>
+    <li class="improved"><span class="tag">Improved</span>Merge commit pages list their parents</li>
+    <li class="improved"><span class="tag">Improved</span>Pasted blocks land at the indent they belong at</li>
+    <li class="improved"><span class="tag">Improved</span>Toggle comment keeps indents and follows embedded languages</li>
+    <li class="improved"><span class="tag">Improved</span>Bracket matching reads strings, comments, and interpolations</li>
+    <li class="improved"><span class="tag">Improved</span>Lint directive hovers say what they disable or enable</li>
+    <li class="improved"><span class="tag">Improved</span>Case-preserving replace keeps camelCase and ALL-CAPS words</li>
+    <li class="improved"><span class="tag">Improved</span>Formatting keeps carets and the scroll position in place</li>
+    <li class="improved"><span class="tag">Improved</span>Auto-closed pairs open only before blanks and closers</li>
+    <li class="improved"><span class="tag">Improved</span>Copies from several selections paste one per caret</li>
+    <li class="improved"><span class="tag">Improved</span>Quick Open matches spaced words in any order</li>
+    <li class="improved"><span class="tag">Improved</span>Quick Open paths sit right-aligned and dimmer</li>
+    <li class="improved"><span class="tag">Improved</span>Settings search narrows by pane name and finds account rows</li>
+    <li class="improved"><span class="tag">Improved</span>Restored terminals keep their full scrollback and modes</li>
+    <li class="improved"><span class="tag">Improved</span>Terminal find steps across wrapped rows</li>
+    <li class="improved"><span class="tag">Improved</span>Pane contents follow divider drags live</li>
+    <li class="improved"><span class="tag">Improved</span>Running chat tabs tint with the title gradient</li>
+    <li class="improved"><span class="tag">Improved</span>URLs wrap as one token in chats and the composer</li>
+    <li class="improved"><span class="tag">Improved</span>Hover docs lay out signatures and parameters more cleanly</li>
+    <li class="improved"><span class="tag">Improved</span>.editorconfig changes apply at once, in every window</li>
+    <li class="improved"><span class="tag">Improved</span>Save warnings name characters an encoding can&#x27;t hold</li>
+    <li class="improved"><span class="tag">Improved</span>Skills are found in every folder up to the repository root</li>
+    <li class="improved"><span class="tag">Improved</span>SVG previews take the image menu and drag out</li>
+    <li class="improved"><span class="tag">Improved</span>Patch previews fold deleted files by default</li>
+    <li class="improved"><span class="tag">Improved</span>Inline blame hides while moving between lines</li>
+    <li class="improved"><span class="tag">Improved</span>Removing Claude accounts revokes their token</li>
+    <li class="improved"><span class="tag">Improved</span>Folders opened for the first time show their README</li>
+    <li class="improved"><span class="tag">Improved</span>Open Recent lists 15 folders</li>
+    <li class="improved"><span class="tag">Improved</span><kbd>⇧</kbd>Tab walks back through the composer</li>
+    <li class="added"><span class="tag">Added</span>Context menus on collapsed panes</li>
+    <li class="added"><span class="tag">Added</span>Image menus on composer attachment thumbnails</li>
+    <li class="added"><span class="tag">Added</span><kbd>⌥</kbd><em>-drop</em> of image files onto chats trashes the originals</li>
+    <li class="fixed"><span class="tag">Fixed</span>Stopping a Codex turn ends its running commands</li>
+    <li class="fixed"><span class="tag">Fixed</span>Unreadable chats rebuild from the CLI&#x27;s copy</li>
+    <li class="fixed"><span class="tag">Fixed</span>Malformed HEIC images no longer hang Cove</li>
+    <li class="fixed"><span class="tag">Fixed</span>Sidebar and search scrollers reach the bottom on macOS 27</li>
+    <li class="fixed"><span class="tag">Fixed</span>Terminal text holds steady while panes resize</li>
+    <li class="fixed"><span class="tag">Fixed</span>Diff scrollbars stay above hunk rows</li>
+  </ul>
+</div>

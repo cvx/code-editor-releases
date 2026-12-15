@@ -1,0 +1,136 @@
+<style>
+.cove-log { box-sizing: border-box; max-width: 680px; margin: 0 auto; padding: 6px 16px; }
+.cove-notes { margin: 0; padding: 0; list-style: none;
+              font: 13px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+              color: color-mix(in srgb, currentColor 90%, transparent); }
+.cove-notes li { position: relative; margin: 0 0 8px; padding-left: 75px; }
+.cove-notes .tag {
+  position: absolute; left: 0; top: 1px; padding: 1px 7px 2px; border-radius: 999px;
+  font-size: 10.5px; font-weight: 600; line-height: 1.44; letter-spacing: -0.005em;
+  white-space: nowrap; box-sizing: border-box; min-width: 50.5px; text-align: center;
+}
+.cove-notes li:is(.added, .fixed) .tag { letter-spacing: 0.01em; }
+.cove-notes li.added .tag { min-width: 54px; }
+.cove-notes li.improved .tag { letter-spacing: -0.02em; padding-inline: 6px; }
+.cove-notes li.added .tag { background: rgba(255, 144,   0, .59); color: #472b07; }
+.cove-notes li.fixed .tag { background: rgba( 30, 184,  81, .42); color: #0b3619; }
+.cove-notes li.improved .tag { background: rgba(10, 186, 245, .42); color: #0b3a4b; }
+@media (prefers-color-scheme: dark) {
+  .cove-notes li.added .tag { background: rgba(255, 156,  26, .80); color: #fbf5ed; }
+  .cove-notes li.fixed .tag { background: rgba(  0, 184,  61, .52); color: #d4eddd; }
+  .cove-notes li.improved .tag { background: rgba(0, 184, 245, .52); color: #d4eaf1; }
+}
+.cove-notes code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+                   font-size: .93em; }
+.cove-log h2 { margin: 16px 0 3px; letter-spacing: -0.014em;
+               font: 600 15px/1.3 "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif; }
+.cove-log h2 .v { display: inline-block; box-sizing: border-box;
+                  min-width: 75px; padding: 0 8px 0 6px; }
+.cove-log h2 .when { letter-spacing: -0.014em; opacity: .6;
+                     font: 400 11px/1.3 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; }
+.cove-log > :first-child { margin-top: 0; }
+</style>
+<div class="cove-log">
+  <h2><span class="v">0.23</span><span class="when">December 2, 2026</span></h2>
+  <ul class="cove-notes">
+    <li class="added"><span class="tag">Added</span>Resolving merge conflicts in the editor, conflict by conflict</li>
+    <li class="added"><span class="tag">Added</span>Vivid and Vibrant themes, tinted by the system accent</li>
+    <li class="improved"><span class="tag">Improved</span>Theme accents color the whole app, links their own</li>
+    <li class="added"><span class="tag">Added</span>Codex chats switch accounts without leaving the thread</li>
+    <li class="added"><span class="tag">Added</span>Reopen Closed Window on ⇧⌘T</li>
+    <li class="added"><span class="tag">Added</span>Open Recent Chat in the File menu</li>
+    <li class="added"><span class="tag">Added</span>Send Later, Send in New Session, and Send Immediately for chats</li>
+    <li class="added"><span class="tag">Added</span>Pull request and commit links open as diffs, from Quick Open too</li>
+    <li class="improved"><span class="tag">Improved</span>Git operations no longer hold up the window</li>
+    <li class="added"><span class="tag">Added</span>Codex-generated images show in chats</li>
+    <li class="improved"><span class="tag">Improved</span>Chat prose takes the theme&#x27;s code, link, and reasoning colors</li>
+    <li class="improved"><span class="tag">Improved</span>GitHub issue links in chats shorten to #123</li>
+    <li class="added"><span class="tag">Added</span>⌃⌘↑ and ⌃⌘↓ move lines</li>
+    <li class="added"><span class="tag">Added</span>⌘↑, ⌘↓, Home, and End in previews, ⇧ selecting</li>
+    <li class="added"><span class="tag">Added</span>⇞ and ⇟ page through chats</li>
+    <li class="improved"><span class="tag">Improved</span>Unsaved tabs show a leading dot</li>
+    <li class="improved"><span class="tag">Improved</span>Closing a folderless window&#x27;s last tab closes the window</li>
+    <li class="improved"><span class="tag">Improved</span>Diffs place changes as git does, beside their removals</li>
+    <li class="improved"><span class="tag">Improved</span>Diff file header menus open files, diffs, and history</li>
+    <li class="improved"><span class="tag">Improved</span>⇧-click on diff file headers folds every file</li>
+    <li class="improved"><span class="tag">Improved</span>Model menus tuck older versions into submenus</li>
+    <li class="improved"><span class="tag">Improved</span>Restored tabs whose file is gone stay open as placeholders</li>
+    <li class="improved"><span class="tag">Improved</span>Web previews switch back instantly, in their own colors</li>
+    <li class="improved"><span class="tag">Improved</span>Assistant cards draw real glass</li>
+    <li class="improved"><span class="tag">Improved</span>Sidebar headings fold with Finder-style chevrons</li>
+    <li class="improved"><span class="tag">Improved</span>Source Control returns to each branch&#x27;s last selected commit</li>
+    <li class="improved"><span class="tag">Improved</span>Codex sign-in offers a device code and names accounts by plan</li>
+    <li class="improved"><span class="tag">Improved</span>Chat messaging and notifications are always on</li>
+    <li class="improved"><span class="tag">Improved</span>Running commands always confirm before closing</li>
+    <li class="improved"><span class="tag">Improved</span>Tidier File, View, and Source Control menus</li>
+    <li class="improved"><span class="tag">Improved</span>Panes lay out their content while a drag holds still</li>
+    <li class="improved"><span class="tag">Improved</span>Markdown code blocks sit on a faint band</li>
+    <li class="improved"><span class="tag">Improved</span>Hover docs hang list bullets and badge their flags</li>
+    <li class="improved"><span class="tag">Improved</span>Scrollers flash on keyboard jumps</li>
+    <li class="improved"><span class="tag">Improved</span>Collapsed panes count their hidden tabs as +N more</li>
+    <li class="improved"><span class="tag">Improved</span>Pane title clicks scroll their tab into view</li>
+    <li class="improved"><span class="tag">Improved</span>Slash command recents expire when unused</li>
+    <li class="added"><span class="tag">Added</span>⌥⌘, opens Assistant Settings…</li>
+    <li class="added"><span class="tag">Added</span>⌘-click on image tabs opens the image preview window</li>
+    <li class="fixed"><span class="tag">Fixed</span>Context gauges show usage from the first turn</li>
+    <li class="fixed"><span class="tag">Fixed</span>Claude replies survive background task timeouts</li>
+    <li class="fixed"><span class="tag">Fixed</span>Settings, image preview, and update windows open over fullscreen workspaces</li>
+    <li class="fixed"><span class="tag">Fixed</span>HTML previews overscroll in their page&#x27;s color</li>
+    <li class="fixed"><span class="tag">Fixed</span>Out-of-quota notices drop resets already redeemed</li>
+  </ul>
+  <h2><span class="v">0.22</span><span class="when">November 27, 2026</span></h2>
+  <ul class="cove-notes">
+    <li class="added"><span class="tag">Added</span>Clone Repository… in the File menu, from page URLs too</li>
+    <li class="added"><span class="tag">Added</span><code>.diff</code> and <code>.patch</code> files preview as diff pages</li>
+    <li class="improved"><span class="tag">Improved</span>Markdown files open in preview by default</li>
+    <li class="added"><span class="tag">Added</span>Filterable branch and tag picker in Source Control</li>
+    <li class="added"><span class="tag">Added</span>Sync rows under the branch in Source Control</li>
+    <li class="added"><span class="tag">Added</span>Diffs wrap lines, side by side too, via View menu</li>
+    <li class="improved"><span class="tag">Improved</span>Side by side diffs search both columns and show commits</li>
+    <li class="added"><span class="tag">Added</span>@ in commit messages suggests co-authors</li>
+    <li class="improved"><span class="tag">Improved</span>Assistant context takes diff, terminal, chat, and Source Control selections</li>
+    <li class="improved"><span class="tag">Improved</span>Providers settings with agent logos and an Add Provider sheet</li>
+    <li class="improved"><span class="tag">Improved</span>Summary mode headlines every turn, even without the agent&#x27;s own</li>
+    <li class="added"><span class="tag">Added</span>⌥⌘V attaches copied image files to chats, then trashes them</li>
+    <li class="improved"><span class="tag">Improved</span>Agents show changes across several files as one diff page</li>
+    <li class="added"><span class="tag">Added</span>Checking out and comparing tags in Source Control</li>
+    <li class="added"><span class="tag">Added</span>Publishing branches by dropping them on a remote</li>
+    <li class="added"><span class="tag">Added</span>Copy as Patch on Source Control change rows</li>
+    <li class="added"><span class="tag">Added</span>Edit Remote… changes remotes&#x27; names and URLs together</li>
+    <li class="improved"><span class="tag">Improved</span>Branch and tag subtitles say how far they stand from main</li>
+    <li class="improved"><span class="tag">Improved</span>Source Control reopens where it was left, across relaunches too</li>
+    <li class="improved"><span class="tag">Improved</span>Long commit messages collapse</li>
+    <li class="improved"><span class="tag">Improved</span>Changes and Conflicts headings show their counts</li>
+    <li class="improved"><span class="tag">Improved</span>⌃⌘← and ⌃⌘→ fold or open all of a commit page&#x27;s diffs</li>
+    <li class="improved"><span class="tag">Improved</span>⌘-click on the sidebar&#x27;s Source Control button opens its window</li>
+    <li class="improved"><span class="tag">Improved</span>Scheduled assistant wake-ups survive agent restarts</li>
+    <li class="improved"><span class="tag">Improved</span>Copied chat text keeps its links when pasted</li>
+    <li class="improved"><span class="tag">Improved</span>Slash command suggestions rank most-used commands first</li>
+    <li class="improved"><span class="tag">Improved</span>Go Back returns to previewed pages where they were read</li>
+    <li class="improved"><span class="tag">Improved</span>Hover docs select across prose, code, and dependency cards</li>
+    <li class="improved"><span class="tag">Improved</span>Dependency cards show the lockfile version when not installed</li>
+    <li class="improved"><span class="tag">Improved</span>Opening symlinks selects the link&#x27;s tree row</li>
+    <li class="improved"><span class="tag">Improved</span>Drags from sidebar lists&#x27; empty space select rows</li>
+    <li class="improved"><span class="tag">Improved</span>Pane dividers drag from the toolbar band</li>
+    <li class="improved"><span class="tag">Improved</span>Wrapped lines break after punctuation, never after indent alone</li>
+    <li class="improved"><span class="tag">Improved</span>Diff find centers matches, as the editor does</li>
+    <li class="improved"><span class="tag">Improved</span>Tag lists shelve all but 10 under Previous, with counts</li>
+    <li class="improved"><span class="tag">Improved</span>Working Copy opens on its last change</li>
+    <li class="improved"><span class="tag">Improved</span>Syntax Coloring menu checks the detected language</li>
+    <li class="improved"><span class="tag">Improved</span>Untitled buffers drop a stale language guess</li>
+    <li class="improved"><span class="tag">Improved</span>Missing markdown images show muted alt text and their path</li>
+    <li class="improved"><span class="tag">Improved</span>Followed run tabs say &quot;Waiting for output…&quot; until they print</li>
+    <li class="improved"><span class="tag">Improved</span>Usage meters roll over at their window&#x27;s reset</li>
+    <li class="improved"><span class="tag">Improved</span>Sidebar workspace titles show the folder path on hover</li>
+    <li class="improved"><span class="tag">Improved</span>Switching chats with long recent lists is faster</li>
+    <li class="improved"><span class="tag">Improved</span>Settings&#x27; back and forward step through subpages</li>
+    <li class="improved"><span class="tag">Improved</span>Save to Downloads behind ⌥ in image menus</li>
+    <li class="improved"><span class="tag">Improved</span>Show Frame Rate moves to General settings</li>
+    <li class="improved"><span class="tag">Improved</span>New windows open at 1060 by 660</li>
+    <li class="fixed"><span class="tag">Fixed</span>Context gauges read right after compactions and restores</li>
+    <li class="fixed"><span class="tag">Fixed</span>Scheduled jobs no longer hold account switches when out of quota</li>
+    <li class="fixed"><span class="tag">Fixed</span>Git undo presses during a running step beep instead of queuing</li>
+    <li class="fixed"><span class="tag">Fixed</span>RuboCop servers stop once their folder is gone or untrusted</li>
+    <li class="fixed"><span class="tag">Fixed</span>The clones folder is no longer offered for trust</li>
+  </ul>
+</div>

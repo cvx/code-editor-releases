@@ -1,0 +1,6 @@
+# Archives are assets of the 'updates' release (scripts/sync-archives.sh); kept here for generate_appcast.
+*.zip
+*.delta
+download/
+# Pruned by generate_appcast (--maximum-versions); kept on disk, not published.
+old_updates/
